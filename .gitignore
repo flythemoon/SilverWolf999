@@ -1,0 +1,15 @@
+.DS_Store
+/cache/
+/tmp/
+/dist/
+/local/
+/database/
+/upstream/
+/vendor/
+*.app/
+*.pkg
+*.cvd
+*.cld
+*.dylib
+*.icns
+*.zip
