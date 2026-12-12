@@ -1,0 +1,7 @@
+"CFBundleName" = "银狼999扫描器";
+"CFBundleDisplayName" = "银狼999扫描器";
+"NSDownloadsFolderUsageDescription" = "只读检查下载目录中的文件，以报告潜在威胁。";
+"NSDocumentsFolderUsageDescription" = "只读扫描文稿目录中可访问的文件。";
+"NSDesktopFolderUsageDescription" = "只读扫描桌面上可访问的文件。";
+"NSRemovableVolumesUsageDescription" = "只读扫描选中的外接磁盘或目录。";
+"NSNetworkVolumesUsageDescription" = "只读扫描选中的网络卷文件。";

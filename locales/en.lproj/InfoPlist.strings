@@ -1,0 +1,7 @@
+"CFBundleName" = "Silver Wolf 999 Scanner";
+"CFBundleDisplayName" = "Silver Wolf 999 Scanner";
+"NSDownloadsFolderUsageDescription" = "Scan files in Downloads for threats without modifying them.";
+"NSDocumentsFolderUsageDescription" = "Scan accessible files in Documents without modifying them.";
+"NSDesktopFolderUsageDescription" = "Scan accessible files on the Desktop without modifying them.";
+"NSRemovableVolumesUsageDescription" = "Scan the selected external drive or folder without modifying files.";
+"NSNetworkVolumesUsageDescription" = "Scan selected files on network volumes without modifying them.";
