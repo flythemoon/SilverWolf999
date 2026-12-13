@@ -11,11 +11,15 @@
 
 [构建指南](BUILD.md) · [软件许可](LICENSE) · [反馈问题](https://github.com/flythemoon/SilverWolf999/issues)
 
-> **源码与下载**　扫描器源码在本仓库中。打开 [Releases](https://github.com/flythemoon/SilverWolf999/releases) 中的 v0.2.2，在下载附件（Assets）里可以分别下载扫描器源码 `SilverWolf999-v0.2.2-Source-code.zip` 和 ClamAV 1.4.7 引擎源码 `clamav-1.4.7-Source-code.zip`。直接使用发布版应用无需另装 ClamAV 或病毒库。自行构建时，请按[构建指南](BUILD.md)准备编译好的引擎和官方病毒库。[assets](assets/) 中的四张角色 GIF 和一张头像会打包进应用，缺少相应素材时使用系统图标。
+> **源码与下载**　打开 [Releases](https://github.com/flythemoon/SilverWolf999/releases) 中的 v0.2.2，展开 **Assets（下载附件）**。直接使用请下载 `SilverWolf999-v0.2.2-macOS-Universal.zip`，无需另装 ClamAV 或病毒库。
+>
+> 如需扫描器源码，任选 GitHub 自动生成的 `Source code (zip)` 或 `Source code (tar.gz)` 即可。ClamAV 1.4.7 引擎源码在同一页面单独提供，文件名为 `clamav-1.4.7-Source-code.zip`。自行构建时，请按[构建指南](BUILD.md)准备编译好的引擎和官方病毒库。[assets](assets/) 中的四张角色 GIF 和一张头像会打包进应用，缺少相应素材时使用系统图标。
 
 ## 使用方法
 
-从Releases下载并解压后，或者按[构建指南](BUILD.md)生成应用后，双击打开。（若有需要可以将程序移动至「应用程序」文件夹。软件无需安装可直接使用。）
+从[Releases](https://github.com/flythemoon/SilverWolf999/releases)下载并解压后，或者按[构建指南](BUILD.md)生成应用后，双击打开。（若有需要可以将程序移动至「应用程序」文件夹。软件无需安装可直接使用。）
+
+[Releases](https://github.com/flythemoon/SilverWolf999/releases)内提供的ClamAV源码（clamav-1.4.7-Source-code.zip）是根据ClamAV所使用的GPL-2.0许可要求提供的，如果你不需要从源代码构建此软件，则无需下载。直接使用已经编译好的程序即可。
 
 此软件未经过Apple公证，若提示此软件无法打开，请临时忽略 Mac 安全性设置以打开这个 App，详情可阅读：[Apple 官方说明](https://support.apple.com/zh-cn/102445#openanyway)。
 
@@ -93,11 +97,15 @@ Want Silver Wolf LV.999 to check your Mac for trouble? Silver Wolf 999 Scanner u
 
 [Build guide](BUILD.md#english) · [Software license](LICENSE) · [Report an issue](https://github.com/flythemoon/SilverWolf999/issues)
 
-> **Source code and downloads.** This repository contains the scanner source. Under **Assets** for v0.2.2 on the [Releases page](https://github.com/flythemoon/SilverWolf999/releases), you can download the scanner source (`SilverWolf999-v0.2.2-Source-code.zip`) and the ClamAV 1.4.7 engine source (`clamav-1.4.7-Source-code.zip`) separately. The released app includes ClamAV and its signature databases. If you build the app yourself, follow the [build guide](BUILD.md#english) to prepare the compiled engine and official databases. The build bundles four character GIFs and a portrait from [assets](assets/) and uses system icons if any artwork is missing.
+> **Source code and downloads.** Expand **Assets** under v0.2.2 on the [Releases page](https://github.com/flythemoon/SilverWolf999/releases). To run the app, download `SilverWolf999-v0.2.2-macOS-Universal.zip`. The app includes ClamAV and its signature databases.
+>
+> For the scanner source, choose either of the archives GitHub generates automatically, `Source code (zip)` or `Source code (tar.gz)`. The ClamAV 1.4.7 engine source is available separately on the same page as `clamav-1.4.7-Source-code.zip`. If you build the app yourself, follow the [build guide](BUILD.md#english) to prepare the compiled engine and official databases. The build bundles four character GIFs and a portrait from [assets](assets/) and uses system icons if any artwork is missing.
 
 ### Using the scanner
 
 Download the app from [Releases](https://github.com/flythemoon/SilverWolf999/releases) and unzip it, or build it yourself using the [build guide](BUILD.md#english). Double-click the app to open it. No installation is required. You can move the app to your Applications folder if you like.
+
+We provide the ClamAV source archive (`clamav-1.4.7-Source-code.zip`) on the [Releases page](https://github.com/flythemoon/SilverWolf999/releases) to meet the source distribution requirements of ClamAV’s GPL v2 license. If you don’t plan to build the scanner from source, you can skip this download and use the prebuilt app directly.
 
 This app has not been notarized by Apple. If your Mac says the app can’t be opened, temporarily override your Mac’s security settings to open it. For details, see [Apple Support](https://support.apple.com/en-us/102445#openanyway).
 

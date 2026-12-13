@@ -8,10 +8,8 @@
 
 打开[项目 Releases](https://github.com/flythemoon/SilverWolf999/releases)，找到 v0.2.2，展开该版本下方的 **Assets（下载附件）**。
 
-- `SilverWolf999-v0.2.2-Source-code.zip` 包含扫描器源码、构建脚本和界面素材。解压后，在包含 `build.sh` 的目录中运行下方命令。
-- `clamav-1.4.7-Source-code.zip` 是单独提供的 ClamAV 1.4.7 引擎源码包。上游版本信息见 [ClamAV 1.4.7 发布页](https://github.com/Cisco-Talos/clamav/releases/tag/clamav-1.4.7)。
-
-GitHub 自动生成的 `Source code (zip)` 和 `Source code (tar.gz)` 只包含对应标签下的仓库文件，不会打包另外上传的 Release 附件。
+- **扫描器源码**　任选 GitHub 自动生成的 `Source code (zip)` 或 `Source code (tar.gz)`。两种格式都包含 v0.2.2 标签对应的扫描器源码、构建脚本和界面素材。解压后，在包含 `build.sh` 的目录中运行下方命令。
+- **ClamAV 引擎源码**　如需引擎源码，请单独下载 `clamav-1.4.7-Source-code.zip`。上游版本信息见 [ClamAV 1.4.7 发布页](https://github.com/Cisco-Talos/clamav/releases/tag/clamav-1.4.7)。
 
 如果只想构建扫描器，直接按下面的步骤准备 macOS 通用版引擎即可。`build.sh` 不会编译 ClamAV。若要自行编译引擎，请参考 [ClamAV 官方构建说明](https://docs.clamav.net/manual/Development/build-installer-packages.html)，并将 `CLAMAV_PREFIX` 指向具有兼容目录结构的构建安装目录。该目录需包含 `include/` 下的头文件和 `lib/` 下的通用动态库，不能直接指向源码解压目录。
 
@@ -49,10 +47,8 @@ These steps are for developers. The finished app bundles its engine and definiti
 
 Find v0.2.2 on the [project Releases page](https://github.com/flythemoon/SilverWolf999/releases) and expand **Assets** under that release.
 
-- `SilverWolf999-v0.2.2-Source-code.zip` contains the scanner source, build scripts and artwork. Extract it and run the commands above from the directory containing `build.sh`.
-- `clamav-1.4.7-Source-code.zip` contains the ClamAV 1.4.7 engine source, provided separately. For upstream release information, see [ClamAV 1.4.7](https://github.com/Cisco-Talos/clamav/releases/tag/clamav-1.4.7).
-
-GitHub automatically generates `Source code (zip)` and `Source code (tar.gz)` from the tagged repository files. These archives do not include separately uploaded release assets.
+- **Scanner source** — Download either `Source code (zip)` or `Source code (tar.gz)`. GitHub automatically generates both archives from the v0.2.2 tag. Each contains the scanner source, build scripts and artwork. Extract the archive and run the commands above from the directory containing `build.sh`.
+- **ClamAV engine source** — If you need the engine source, download `clamav-1.4.7-Source-code.zip` separately. For upstream release information, see [ClamAV 1.4.7](https://github.com/Cisco-Talos/clamav/releases/tag/clamav-1.4.7).
 
 To build just the scanner, use the prebuilt macOS Universal engine described below. `build.sh` does not compile ClamAV. To build the engine yourself, see the [ClamAV package build instructions](https://docs.clamav.net/manual/Development/build-installer-packages.html). Set `CLAMAV_PREFIX` to a compatible installation tree with headers in `include/` and universal dynamic libraries in `lib/`. The extracted source directory alone will not work.
 
