@@ -4,6 +4,17 @@
 
 这是源码构建说明。普通用户运行已构建的应用时，无需另外安装 ClamAV。构建脚本不联网，也不会在系统上安装服务。
 
+## 获取源码
+
+打开[项目 Releases](https://github.com/flythemoon/SilverWolf999/releases)，找到 v0.2.2，展开该版本下方的 **Assets（下载附件）**。
+
+- `SilverWolf999-v0.2.2-Source-code.zip` 包含扫描器源码、构建脚本和界面素材。解压后，在包含 `build.sh` 的目录中运行下方命令。
+- `clamav-1.4.7-Source-code.zip` 是单独提供的 ClamAV 1.4.7 引擎源码包。上游版本信息见 [ClamAV 1.4.7 发布页](https://github.com/Cisco-Talos/clamav/releases/tag/clamav-1.4.7)。
+
+GitHub 自动生成的 `Source code (zip)` 和 `Source code (tar.gz)` 只包含对应标签下的仓库文件，不会打包另外上传的 Release 附件。
+
+如果只想构建扫描器，直接按下面的步骤准备 macOS 通用版引擎即可。`build.sh` 不会编译 ClamAV。若要自行编译引擎，请参考 [ClamAV 官方构建说明](https://docs.clamav.net/manual/Development/build-installer-packages.html)，并将 `CLAMAV_PREFIX` 指向具有兼容目录结构的构建安装目录。该目录需包含 `include/` 下的头文件和 `lib/` 下的通用动态库，不能直接指向源码解压目录。
+
 ## 构建环境
 
 1. 使用 Mac 和完整版 Xcode，选择可用的开发者目录。本项目在 Apple Silicon 和 macOS 26.2 SDK 上构建，最低运行版本为 macOS 14.8。
@@ -28,11 +39,24 @@ bash build.sh
 
 默认打包 `assets/` 内的角色 GIF 和头像，素材缺失时使用系统图标。可用自己有权使用的图片替换，文件名见 `src/Artwork.swift`。自行构建时，日常病毒库日期取决于你使用的 `daily.cvd`。
 
-发布二进制前，请另行核实主题素材、病毒库、依赖和商标的分发条件。按照 [GPLv2 第 3 条](https://opensource.org/license/gpl-2.0)安排对应源码，包含适用的链接组件和构建脚本。注意 [ClamAV 的 RAR 支持](https://docs.clamav.net/manual/Installing/Packages.html)涉及另行许可的 UnRAR 组件。源代码仓库本身不包含这些依赖的完整对应源码。
+发布二进制前，请另行核实主题素材、病毒库、依赖和商标的分发条件。若按 [GPLv2 第 3(a) 款](https://opensource.org/license/gpl-2.0)随附源码，请对照实际发布的应用核对完整对应源码，包括适用的链接组件、修改及构建和安装脚本，并在同一发布页提供同等便利的下载方式。单独的 ClamAV 上游源码包未必覆盖所有依赖。[ClamAV 的 RAR 支持](https://docs.clamav.net/manual/Installing/Packages.html)涉及另行许可的 UnRAR 组件。
 
 ## English
 
 These steps are for developers. The finished app bundles its engine and definitions. The build script neither downloads files nor installs a service.
+
+### Getting the source
+
+Find v0.2.2 on the [project Releases page](https://github.com/flythemoon/SilverWolf999/releases) and expand **Assets** under that release.
+
+- `SilverWolf999-v0.2.2-Source-code.zip` contains the scanner source, build scripts and artwork. Extract it and run the commands above from the directory containing `build.sh`.
+- `clamav-1.4.7-Source-code.zip` contains the ClamAV 1.4.7 engine source, provided separately. For upstream release information, see [ClamAV 1.4.7](https://github.com/Cisco-Talos/clamav/releases/tag/clamav-1.4.7).
+
+GitHub automatically generates `Source code (zip)` and `Source code (tar.gz)` from the tagged repository files. These archives do not include separately uploaded release assets.
+
+To build just the scanner, use the prebuilt macOS Universal engine described below. `build.sh` does not compile ClamAV. To build the engine yourself, see the [ClamAV package build instructions](https://docs.clamav.net/manual/Development/build-installer-packages.html). Set `CLAMAV_PREFIX` to a compatible installation tree with headers in `include/` and universal dynamic libraries in `lib/`. The extracted source directory alone will not work.
+
+### Build requirements
 
 1. Use a Mac with full Xcode selected. The project was built on Apple Silicon with the macOS 26.2 SDK and targets macOS 14.8 or later.
 2. Obtain the official [ClamAV 1.4.7 macOS Universal package](https://www.clamav.net/downloads) and [verify its origin and signature](https://docs.clamav.net/manual/Installing.html). The build expects the official layout, library versions and run paths. It defaults to `/usr/local/clamav`. A prepared local copy also works.
@@ -43,4 +67,4 @@ Run the commands above from the repository root. Only the initial FreshClam down
 
 The build includes the GIFs and portrait in `assets/` and falls back to system icons when files are missing. You can substitute artwork you have permission to use, keeping the filenames in `src/Artwork.swift`. The database date comes from your copy of `daily.cvd`.
 
-Before distributing binaries, verify rights to the artwork, databases, dependencies and trademarks. Make corresponding source available under [GPLv2 section 3](https://opensource.org/license/gpl-2.0), including applicable linked components and build scripts. [RAR support](https://docs.clamav.net/manual/Installing/Packages.html) uses separately licensed UnRAR components. This source tree does not include the complete corresponding source for those dependencies.
+Before distributing binaries, verify rights to the artwork, databases, dependencies and trademarks. If using [GPLv2 section 3(a)](https://opensource.org/license/gpl-2.0), check the complete corresponding source against the actual release, including applicable linked components, changes, and build and installation scripts. Offer equivalent access to that source on the same release page. The upstream ClamAV archive alone may not cover every dependency. [RAR support](https://docs.clamav.net/manual/Installing/Packages.html) uses separately licensed UnRAR components.
